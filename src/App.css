@@ -1,0 +1,79 @@
+/* src/App.css */
+
+.calculator {
+  width: 90%;
+  max-width: 360px; /* Stops it from getting too big on desktops */
+  background-color: #2a2a2a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.display {
+  background-color: #1c1c1c;
+  color: #fff;
+  font-size: 3.5rem; /* Scales with root font size */
+  padding: 1.5rem 1rem;
+  text-align: right;
+  word-wrap: break-word;
+  word-break: break-all;
+  min-height: 120px;
+}
+
+.buttons {
+  display: grid;
+  /* Creates the 4-column grid */
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px; /* Creates the thin lines between buttons */
+}
+
+.button {
+  background-color: #4a4a4a;
+  color: white;
+  border: none;
+  font-size: 1.5rem;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #5a5a5a;
+}
+
+.button:active {
+  background-color: #6a6a6a;
+}
+
+/* Specific Button Styles */
+
+.btn-operator {
+  background-color: #ff9500; /* Orange for operators */
+  color: white;
+}
+
+.btn-operator:hover {
+  background-color: #ffa72b;
+}
+
+.btn-operator:active {
+  background-color: #ffb74d;
+}
+
+.btn-function {
+  background-color: #d4d4d2; /* Light grey for AC, C */
+  color: #1c1c1c;
+}
+
+.btn-function:hover {
+  background-color: #e0e0e0;
+}
+
+.btn-function:active {
+  background-color: #ebebeb;
+}
+
+/* Makes the '0' button span two columns */
+.btn-zero {
+  grid-column: span 2;
+}
